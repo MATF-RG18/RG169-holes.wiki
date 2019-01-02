@@ -1,0 +1,1 @@
+Izbacene su teksture i koordinatni sistem.
